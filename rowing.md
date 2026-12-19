@@ -52,15 +52,15 @@ On the finest balsa wood raft that kroner can buy.
 
 **Dates:** 2026-06-02 -- Present
 
-**Meters rowed:** 868,381
+**Meters rowed:** 874,443
 
 **Total meters:** 7,379,614.3
 
-**Completion Percentage:** 11.77%
+**Completion Percentage:** 11.85%
 
 | Name | Meters Rowed | % of Total | Time Rowed | Calories Burned |
 | :--- | :--- | :--- | :--- | :--- |
-| Ham the Ast-row Chimp | 419,736 | 5.69% | 40h 50m 16s | 23,064 |
+| Ham the Ast-row Chimp | 425,798 | 5.77% | 41h 27m 20s | 23,396 |
 | Jim Chimpsky | 361,900 | 4.9% | 36h 33m 55s | 18,177 |
 | 3D Rowkey | 78,681 | 1.07% | 5h 25m 10s | 5,080 |
 | Oar-angutan | 6,036 | 0.08% | 0h 30m 08s | 330 |
@@ -74,15 +74,15 @@ Will we mutiny as well?
 
 **Dates:** 2026-04-17 -- Present
 
-**Meters rowed:** 1,202,781
+**Meters rowed:** 1,208,843
 
 **Total meters:** 56,478,072.1
 
-**Completion Percentage:** 2.13%
+**Completion Percentage:** 2.14%
 
 | Name | Meters Rowed | % of Total | Time Rowed | Calories Burned |
 | :--- | :--- | :--- | :--- | :--- |
-| Ham the Ast-row Chimp | 567,802 | 1.01% | 55h 02m 59s | 31,159 |
+| Ham the Ast-row Chimp | 573,864 | 1.02% | 55h 40m 03s | 31,491 |
 | Jim Chimpsky | 497,124 | 0.88% | 51h 10m 08s | 24,962 |
 | 3D Rowkey | 78,681 | 0.14% | 5h 25m 10s | 5,080 |
 | Oar-angutan | 48,556 | 0.09% | 4h 31m 21s | 2,530 |

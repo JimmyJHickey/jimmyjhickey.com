@@ -686,9 +686,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
   </script>
   <script>
     const fullSegs = [[[-12.0508, -77.1512], [-10.5, -85.0], [-7.2, -105.0], [-9.0, -125.0], [-13.5, -138.5], [-16.0274, -142.4372]]];
-    const progSegs = [[[-12.0508, -77.1512], [-10.509824223984833, -84.95027832782296]]];
+    const progSegs = [[[-12.0508, -77.1512], [-10.5, -85.0], [-10.499221769187452, -85.00471655037909]]];
     const fullFlat = [[-12.0508, -77.1512], [-10.5, -85.0], [-7.2, -105.0], [-9.0, -125.0], [-13.5, -138.5], [-16.0274, -142.4372]];
-    const boatLatLng = [-10.509824223984833, -84.95027832782296];
+    const boatLatLng = [-10.499221769187452, -85.00471655037909];
  
     const map = L.map('map');
  
@@ -723,7 +723,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
  
     L.marker(boatLatLng, { icon: rowerIcon })
       .addTo(map)
-      .bindPopup(`<b>Current Position</b><br/>868,381&nbsp;m rowed<br/>11.77% complete<br/>Time: 83h 30m 59s<br/>Calories: 46,754`)
+      .bindPopup(`<b>Current Position</b><br/>874,443&nbsp;m rowed<br/>11.85% complete<br/>Time: 84h 08m 03s<br/>Calories: 47,086`)
       .openPopup();
  
     // Start & finish markers
