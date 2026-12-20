@@ -40,11 +40,11 @@ title: Chess
 
 # Jimbo's All Level Chess Challenge 2026
 
-_Last updated: Dec 20, 2026 11:00 AM EST_
+_Last updated: Dec 20, 2026 12:00 PM EST_
 
 ## Highlights
 
-- **Total Elo gained (all players):** -89
+- **Total Elo gained (all players):** -96
 - **Best day:** lulunigel gained **+52** on Nov 24, 2026
 - **Worst day:** lulunigel lost **-109** on Nov 23, 2026
 
@@ -53,7 +53,7 @@ _Last updated: Dec 20, 2026 11:00 AM EST_
 | Rank | Name | Gain | Current Elo |
 |---:|:---|---:|---:|
 | ♔ 1 | RefriedSam | +65 | 1005 |
-| ♕ 2 | andypatrol | +30 | 1848 |
+| ♕ 2 | andypatrol | +23 | 1841 |
 | ♖ 3 | NoDote | +0 | 1136 |
 | ♖ 3 | StarChar21 | +0 | 1051 |
 | ♖ 3 | Aopus | +0 | 1301 |
