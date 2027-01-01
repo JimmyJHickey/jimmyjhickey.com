@@ -40,7 +40,7 @@ title: Chess
 
 # Jimbo's All Level Chess Challenge 2026
 
-_Last updated: Dec 31, 2026 11:00 PM EST_
+_Last updated: Jan 01, 2027 12:00 AM EST_
 
 ## Highlights
 
