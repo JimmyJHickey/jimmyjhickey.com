@@ -40,7 +40,7 @@ title: Chess
 
 # Jimbo's All Level Chess Challenge 2026
 
-_Last updated: Jan 01, 2027 01:00 PM EST_
+_Last updated: Jan 01, 2027 01:53 PM EST_
 
 ## Highlights
 
@@ -54,11 +54,8 @@ _Last updated: Jan 01, 2027 01:00 PM EST_
 |---:|:---|---:|---:|
 | ♔ 1 | RefriedSam | +65 | 1005 |
 | ♕ 2 | andypatrol | +35 | 1853 |
-| ♖ 3 | NoDote | +0 | 1136 |
-| ♖ 3 | StarChar21 | +0 | 1051 |
-| ♖ 3 | Aopus | +0 | 1301 |
-| ♙ 6 | JimmyJHickey | -68 | 1278 |
-| ♙ 7 | lulunigel | -168 | 1083 |
+| ♖ 3 | JimmyJHickey | -68 | 1278 |
+| ♗ 4 | lulunigel | -168 | 1083 |
 
 ## Total Elo Change
 
